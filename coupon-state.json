@@ -79,7 +79,7 @@
             "id": "322609972",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 1997,
+            "stock": 1984,
             "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
             "url": "https://giftshop-tw.line.me/products/322609972"
           }
@@ -148,7 +148,16 @@
         "url": "https://giftshop-tw.line.me/products/322596148"
       }
     ],
-    "homeProducts": []
+    "homeProducts": [
+      {
+        "id": "322609972",
+        "buyable": true,
+        "saleStatus": "SALE",
+        "stock": 1985,
+        "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
+        "url": "https://giftshop-tw.line.me/products/322609972"
+      }
+    ]
   },
-  "updatedAt": "2026-12-01T00:11:09.990406+08:00"
+  "updatedAt": "2026-12-01T01:11:03.125325+08:00"
 }
