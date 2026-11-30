@@ -79,7 +79,7 @@
             "id": "322596152",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 775,
+            "stock": 764,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
             "url": "https://giftshop-tw.line.me/products/322596152"
           }
@@ -102,12 +102,30 @@
       "https://gift-shop.landpress.line.me/202612_family_icecream/": {
         "status": "LIVE",
         "title": "LINE禮物｜12月新朋友限定心意禮！新客購買/送禮 全家 Fami霜淇淋(口味不限) 只要1元！",
-        "products": []
+        "products": [
+          {
+            "id": "322609972",
+            "buyable": false,
+            "saleStatus": "WAIT",
+            "stock": 2000,
+            "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
+            "url": "https://giftshop-tw.line.me/products/322609972"
+          }
+        ]
       },
       "https://gift-shop.landpress.line.me/202612_7-11_breakfast/": {
         "status": "LIVE",
         "title": "LINE禮物｜12月新朋友限定心意禮！新客購買/送禮 7-ELEVEN 45元超值餐購物金 只要1元！",
-        "products": []
+        "products": [
+          {
+            "id": "322609975",
+            "buyable": false,
+            "saleStatus": "WAIT",
+            "stock": 9400,
+            "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
+            "url": "https://giftshop-tw.line.me/products/322609975"
+          }
+        ]
       },
       "https://gift-shop.landpress.line.me/202612_1point/": {
         "status": "LIVE",
@@ -163,11 +181,11 @@
         "id": "322596152",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 776,
+        "stock": 769,
         "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
         "url": "https://giftshop-tw.line.me/products/322596152"
       }
     ]
   },
-  "updatedAt": "2026-11-30T15:10:51.838595+08:00"
+  "updatedAt": "2026-11-30T16:11:54.817368+08:00"
 }
