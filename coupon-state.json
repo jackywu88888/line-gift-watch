@@ -57,8 +57,8 @@
       },
       "2573064": {
         "status": "ISSUING",
-        "remaining": 8339,
-        "claimed": 6661,
+        "remaining": 8259,
+        "claimed": 6741,
         "title": "新客限定：$90元限量優惠券"
       }
     },
@@ -85,7 +85,7 @@
             "id": "322609972",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 801,
+            "stock": 778,
             "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
             "url": "https://giftshop-tw.line.me/products/322609972"
           }
@@ -113,7 +113,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 91678,
+            "stock": 91506,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -121,7 +121,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 93332,
+            "stock": 93197,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -129,7 +129,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 93289,
+            "stock": 93144,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -137,7 +137,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 93118,
+            "stock": 92979,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -156,14 +156,14 @@
     ],
     "homeProducts": [
       {
-        "id": "322606846",
+        "id": "322609972",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 91699,
-        "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
-        "url": "https://giftshop-tw.line.me/products/322606846"
+        "stock": 780,
+        "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
+        "url": "https://giftshop-tw.line.me/products/322609972"
       }
     ]
   },
-  "updatedAt": "2026-12-03T00:12:22.490297+08:00"
+  "updatedAt": "2026-12-03T01:12:43.612922+08:00"
 }
