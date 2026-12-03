@@ -60,6 +60,12 @@
         "remaining": 6902,
         "claimed": 8098,
         "title": "新客限定：$90元限量優惠券"
+      },
+      "2574603": {
+        "status": "ISSUING",
+        "remaining": 19816,
+        "claimed": 184,
+        "title": "新客專屬：$90元限量優惠券"
       }
     },
     "campaigns": {
@@ -85,7 +91,7 @@
             "id": "322609972",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 551,
+            "stock": 532,
             "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
             "url": "https://giftshop-tw.line.me/products/322609972"
           }
@@ -113,7 +119,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 89838,
+            "stock": 89704,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -121,7 +127,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 92109,
+            "stock": 92009,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -129,7 +135,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 91921,
+            "stock": 91835,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -137,7 +143,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 91769,
+            "stock": 91675,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -159,11 +165,11 @@
         "id": "322609972",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 556,
+        "stock": 530,
         "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
         "url": "https://giftshop-tw.line.me/products/322609972"
       }
     ]
   },
-  "updatedAt": "2026-12-04T00:09:02.562939+08:00"
+  "updatedAt": "2026-12-04T01:10:30.208368+08:00"
 }
