@@ -63,8 +63,8 @@
       },
       "2574603": {
         "status": "ISSUING",
-        "remaining": 17770,
-        "claimed": 2230,
+        "remaining": 17669,
+        "claimed": 2331,
         "title": "新客專屬：$90元限量優惠券"
       }
     },
@@ -91,7 +91,7 @@
             "id": "322609972",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 83,
+            "stock": 45,
             "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
             "url": "https://giftshop-tw.line.me/products/322609972"
           }
@@ -119,7 +119,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 88596,
+            "stock": 88549,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -127,7 +127,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 91469,
+            "stock": 91446,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -135,7 +135,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 91165,
+            "stock": 91147,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -143,7 +143,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 90944,
+            "stock": 90922,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -165,11 +165,11 @@
         "id": "322609972",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 85,
+        "stock": 57,
         "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
         "url": "https://giftshop-tw.line.me/products/322609972"
       }
     ]
   },
-  "updatedAt": "2026-12-04T20:11:50.653122+08:00"
+  "updatedAt": "2026-12-04T21:13:33.333125+08:00"
 }
