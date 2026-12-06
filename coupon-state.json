@@ -63,8 +63,8 @@
       },
       "2574603": {
         "status": "ISSUING",
-        "remaining": 12401,
-        "claimed": 7599,
+        "remaining": 12359,
+        "claimed": 7641,
         "title": "新客專屬：$90元限量優惠券"
       }
     },
@@ -105,7 +105,7 @@
             "id": "322609975",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 6908,
+            "stock": 6884,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
             "url": "https://giftshop-tw.line.me/products/322609975"
           }
@@ -119,7 +119,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 84525,
+            "stock": 84520,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -165,11 +165,11 @@
         "id": "322609975",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 6916,
+        "stock": 6885,
         "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
         "url": "https://giftshop-tw.line.me/products/322609975"
       }
     ]
   },
-  "updatedAt": "2026-12-07T03:11:01.945347+08:00"
+  "updatedAt": "2026-12-07T04:10:34.749861+08:00"
 }
