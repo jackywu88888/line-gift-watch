@@ -63,8 +63,8 @@
       },
       "2574603": {
         "status": "ISSUING",
-        "remaining": 11876,
-        "claimed": 8124,
+        "remaining": 11775,
+        "claimed": 8225,
         "title": "新客專屬：$90元限量優惠券"
       }
     },
@@ -105,7 +105,7 @@
             "id": "322609975",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 6767,
+            "stock": 6705,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
             "url": "https://giftshop-tw.line.me/products/322609975"
           }
@@ -119,7 +119,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 84351,
+            "stock": 84300,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -127,7 +127,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 89149,
+            "stock": 89124,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -135,7 +135,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 88763,
+            "stock": 88736,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -143,7 +143,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 88237,
+            "stock": 88204,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -165,11 +165,11 @@
         "id": "322609975",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 6774,
+        "stock": 6706,
         "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
         "url": "https://giftshop-tw.line.me/products/322609975"
       }
     ]
   },
-  "updatedAt": "2026-12-07T12:12:22.341911+08:00"
+  "updatedAt": "2026-12-07T13:11:32.105104+08:00"
 }
