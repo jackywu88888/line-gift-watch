@@ -69,8 +69,8 @@
       },
       "2574604": {
         "status": "ISSUING",
-        "remaining": 14842,
-        "claimed": 158,
+        "remaining": 14809,
+        "claimed": 191,
         "title": "新客驚喜：$90元限量優惠券"
       }
     },
@@ -111,7 +111,7 @@
             "id": "322609975",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 6464,
+            "stock": 6461,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
             "url": "https://giftshop-tw.line.me/products/322609975"
           }
@@ -125,7 +125,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 83148,
+            "stock": 83086,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -133,7 +133,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 88358,
+            "stock": 88332,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -141,7 +141,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 87822,
+            "stock": 87787,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -149,7 +149,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 87364,
+            "stock": 87332,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -171,11 +171,11 @@
         "id": "322606846",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 83156,
+        "stock": 83098,
         "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
         "url": "https://giftshop-tw.line.me/products/322606846"
       }
     ]
   },
-  "updatedAt": "2026-12-08T02:10:50.648554+08:00"
+  "updatedAt": "2026-12-08T03:13:50.998197+08:00"
 }
