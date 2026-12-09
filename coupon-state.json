@@ -69,8 +69,8 @@
       },
       "2574604": {
         "status": "ISSUING",
-        "remaining": 10849,
-        "claimed": 4151,
+        "remaining": 10380,
+        "claimed": 4620,
         "title": "新客驚喜：$90元限量優惠券"
       }
     },
@@ -111,7 +111,7 @@
             "id": "322609975",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 5505,
+            "stock": 5467,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
             "url": "https://giftshop-tw.line.me/products/322609975"
           }
@@ -125,7 +125,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 80849,
+            "stock": 80778,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -133,7 +133,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 86829,
+            "stock": 86792,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -141,7 +141,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 86202,
+            "stock": 86162,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -149,11 +149,21 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 85640,
+            "stock": 85587,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
         ]
+      },
+      "https://gift-shop.landpress.line.me/202701_7-11_coffee/": {
+        "status": "LIVE",
+        "title": "LINE禮物｜1月新朋友限定心意禮！新客購買/送禮 7-ELEVEN CITY CAFE 熱美式咖啡(大) 只要1元！",
+        "products": []
+      },
+      "https://gift-shop.landpress.line.me/202701_7-11_breakfast/": {
+        "status": "LIVE",
+        "title": "LINE禮物｜1月新朋友限定心意禮！新客購買/送禮 7-ELEVEN 45元超值餐購物金 只要1元！",
+        "products": []
       }
     },
     "watchedProducts": [
@@ -171,11 +181,11 @@
         "id": "322609975",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 5536,
+        "stock": 5474,
         "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
         "url": "https://giftshop-tw.line.me/products/322609975"
       }
     ]
   },
-  "updatedAt": "2026-12-09T22:15:45.191428+08:00"
+  "updatedAt": "2026-12-09T23:12:24.875914+08:00"
 }
