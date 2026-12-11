@@ -75,8 +75,8 @@
       },
       "2576694": {
         "status": "ISSUING",
-        "remaining": 18987,
-        "claimed": 1013,
+        "remaining": 18810,
+        "claimed": 1190,
         "title": "新客雙12：$90元限量優惠券"
       }
     },
@@ -117,7 +117,7 @@
             "id": "322609975",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 4607,
+            "stock": 4598,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
             "url": "https://giftshop-tw.line.me/products/322609975"
           }
@@ -131,7 +131,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 75945,
+            "stock": 75834,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -139,7 +139,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 84476,
+            "stock": 84407,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -147,7 +147,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 83784,
+            "stock": 83728,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -155,7 +155,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 83052,
+            "stock": 82987,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -184,5 +184,5 @@
     ],
     "homeProducts": []
   },
-  "updatedAt": "2026-12-11T11:11:24.320622+08:00"
+  "updatedAt": "2026-12-11T12:13:04.817478+08:00"
 }
