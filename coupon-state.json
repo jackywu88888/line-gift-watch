@@ -87,8 +87,8 @@
       },
       "2576722": {
         "status": "ISSUING",
-        "remaining": 4634,
-        "claimed": 366,
+        "remaining": 4547,
+        "claimed": 453,
         "title": "新客好康：$90元限量優惠券"
       }
     },
@@ -129,7 +129,7 @@
             "id": "322609975",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 2101,
+            "stock": 2077,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
             "url": "https://giftshop-tw.line.me/products/322609975"
           }
@@ -143,7 +143,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 63469,
+            "stock": 63146,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -151,7 +151,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 75488,
+            "stock": 75190,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -159,7 +159,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 74632,
+            "stock": 74375,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -167,7 +167,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 73370,
+            "stock": 73075,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -199,11 +199,19 @@
         "id": "322609975",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 2101,
+        "stock": 2084,
         "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
         "url": "https://giftshop-tw.line.me/products/322609975"
+      },
+      {
+        "id": "322109539",
+        "buyable": true,
+        "saleStatus": "SALE",
+        "stock": 99975874,
+        "name": "[LINE POINTS 1點大於1元活動]【麥當勞】薯條(大)好禮即享券",
+        "url": "https://giftshop-tw.line.me/products/322109539"
       }
     ]
   },
-  "updatedAt": "2026-12-16T06:11:13.443188+08:00"
+  "updatedAt": "2026-12-16T07:11:05.560573+08:00"
 }
