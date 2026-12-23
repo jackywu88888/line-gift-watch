@@ -1,12 +1,6 @@
 {
   "last": {
     "coupons": {
-      "2570299": {
-        "status": "EXPIRED",
-        "remaining": 2179,
-        "claimed": 2821,
-        "title": "新客快閃：$80元限量優惠券"
-      },
       "2570897": {
         "status": "EXPIRED",
         "remaining": 3031,
@@ -80,9 +74,9 @@
         "title": "新客快閃回饋:90元限量優惠券"
       },
       "2579265": {
-        "status": "ISSUING",
-        "remaining": 4064,
-        "claimed": 936,
+        "status": "EXPIRED",
+        "remaining": 3983,
+        "claimed": 1017,
         "title": "12/23限定:$90元新客限量優惠券"
       }
     },
@@ -137,7 +131,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 35051,
+            "stock": 34877,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -145,7 +139,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 52873,
+            "stock": 52724,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -153,7 +147,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 51856,
+            "stock": 51724,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -161,7 +155,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 49832,
+            "stock": 49696,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -193,11 +187,11 @@
         "id": "322609979",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 1923,
+        "stock": 1707,
         "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN CITY CAFE熱美式(大)",
         "url": "https://giftshop-tw.line.me/products/322609979"
       }
     ]
   },
-  "updatedAt": "2026-12-23T23:13:50.231123+08:00"
+  "updatedAt": "2026-12-24T00:16:45.322021+08:00"
 }
