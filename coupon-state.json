@@ -81,8 +81,8 @@
       },
       "2579265": {
         "status": "ISSUING",
-        "remaining": 4659,
-        "claimed": 341,
+        "remaining": 4578,
+        "claimed": 422,
         "title": "12/23限定:$90元新客限量優惠券"
       }
     },
@@ -137,7 +137,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 36303,
+            "stock": 36047,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -145,7 +145,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 54053,
+            "stock": 53815,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -153,7 +153,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 52993,
+            "stock": 52762,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -161,7 +161,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 51006,
+            "stock": 50776,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -193,11 +193,11 @@
         "id": "322609979",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 2085,
+        "stock": 2072,
         "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN CITY CAFE熱美式(大)",
         "url": "https://giftshop-tw.line.me/products/322609979"
       }
     ]
   },
-  "updatedAt": "2026-12-23T16:16:42.628360+08:00"
+  "updatedAt": "2026-12-23T17:16:49.667069+08:00"
 }
