@@ -1,12 +1,6 @@
 {
   "last": {
     "coupons": {
-      "2570897": {
-        "status": "EXPIRED",
-        "remaining": 3031,
-        "claimed": 1969,
-        "title": "新客快閃加碼:$90元限量優惠券"
-      },
       "2570899": {
         "status": "EXPIRED",
         "remaining": 2714,
@@ -137,7 +131,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 17812,
+            "stock": 15429,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -145,7 +139,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 39721,
+            "stock": 37652,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -153,7 +147,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 38254,
+            "stock": 36073,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -161,7 +155,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 35960,
+            "stock": 33752,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -201,11 +195,11 @@
         "id": "322606846",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 18408,
+        "stock": 15842,
         "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
         "url": "https://giftshop-tw.line.me/products/322606846"
       }
     ]
   },
-  "updatedAt": "2026-12-25T23:14:06.563914+08:00"
+  "updatedAt": "2026-12-26T00:16:21.814612+08:00"
 }
