@@ -125,7 +125,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 6671,
+            "stock": 6635,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -133,7 +133,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 30007,
+            "stock": 29981,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -141,7 +141,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 28059,
+            "stock": 28032,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -149,7 +149,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 25754,
+            "stock": 25724,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -181,11 +181,19 @@
         "id": "322609983",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 2047,
+        "stock": 2028,
         "name": "[新客限定1元體驗品]【麥當勞】 麥當勞豬肉滿福堡加蛋好禮即享券",
         "url": "https://giftshop-tw.line.me/products/322609983"
+      },
+      {
+        "id": "322109539",
+        "buyable": true,
+        "saleStatus": "SALE",
+        "stock": 99975608,
+        "name": "[LINE POINTS 1點大於1元活動]【麥當勞】薯條(大)好禮即享券",
+        "url": "https://giftshop-tw.line.me/products/322109539"
       }
     ]
   },
-  "updatedAt": "2026-12-27T06:14:35.380905+08:00"
+  "updatedAt": "2026-12-27T07:14:44.711840+08:00"
 }
