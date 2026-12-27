@@ -1,12 +1,6 @@
 {
   "last": {
     "coupons": {
-      "2570900": {
-        "status": "EXPIRED",
-        "remaining": 2941,
-        "claimed": 2059,
-        "title": "新客快閃限定:$90元限量優惠券"
-      },
       "2573064": {
         "status": "EXPIRED",
         "remaining": 6902,
@@ -74,9 +68,9 @@
         "title": "12/24限定:$90元新客限量優惠券"
       },
       "2580346": {
-        "status": "ISSUING",
-        "remaining": 2832,
-        "claimed": 2168,
+        "status": "EXPIRED",
+        "remaining": 2626,
+        "claimed": 2374,
         "title": "新客有禮：$90元限量優惠券"
       }
     },
@@ -131,7 +125,7 @@
             "id": "322606846",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 4193,
+            "stock": 4095,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
@@ -139,7 +133,7 @@
             "id": "322613935",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 27973,
+            "stock": 27876,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
@@ -147,7 +141,7 @@
             "id": "322613939",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 26043,
+            "stock": 25941,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
@@ -155,7 +149,7 @@
             "id": "322613940",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 23640,
+            "stock": 23531,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -187,11 +181,11 @@
         "id": "322609983",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 656,
+        "stock": 610,
         "name": "[新客限定1元體驗品]【麥當勞】 麥當勞豬肉滿福堡加蛋好禮即享券",
         "url": "https://giftshop-tw.line.me/products/322609983"
       }
     ]
   },
-  "updatedAt": "2026-12-27T23:16:47.699385+08:00"
+  "updatedAt": "2026-12-28T00:16:38.960133+08:00"
 }
