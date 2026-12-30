@@ -136,32 +136,32 @@
           {
             "id": "322606846",
             "buyable": false,
-            "saleStatus": "OUTOFSTOCK",
+            "saleStatus": "CLOSE",
             "stock": 0,
             "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322606846"
           },
           {
             "id": "322613935",
-            "buyable": true,
-            "saleStatus": "SALE",
-            "stock": 22160,
+            "buyable": false,
+            "saleStatus": "CLOSE",
+            "stock": 21846,
             "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613935"
           },
           {
             "id": "322613939",
-            "buyable": true,
-            "saleStatus": "SALE",
-            "stock": 20052,
+            "buyable": false,
+            "saleStatus": "CLOSE",
+            "stock": 19737,
             "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613939"
           },
           {
             "id": "322613940",
-            "buyable": true,
-            "saleStatus": "SALE",
-            "stock": 17642,
+            "buyable": false,
+            "saleStatus": "CLOSE",
+            "stock": 17223,
             "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
             "url": "https://giftshop-tw.line.me/products/322613940"
           }
@@ -208,5 +208,5 @@
     ],
     "homeProducts": []
   },
-  "updatedAt": "2026-12-30T23:15:33.537613+08:00"
+  "updatedAt": "2026-12-31T00:13:25.687719+08:00"
 }
