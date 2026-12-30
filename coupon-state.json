@@ -206,7 +206,16 @@
         "url": "https://giftshop-tw.line.me/products/322596148"
       }
     ],
-    "homeProducts": []
+    "homeProducts": [
+      {
+        "id": "322109539",
+        "buyable": true,
+        "saleStatus": "SALE",
+        "stock": 99975502,
+        "name": "[LINE POINTS 1點大於1元活動]【麥當勞】薯條(大)好禮即享券",
+        "url": "https://giftshop-tw.line.me/products/322109539"
+      }
+    ]
   },
-  "updatedAt": "2026-12-31T06:17:05.809530+08:00"
+  "updatedAt": "2026-12-31T07:14:42.153735+08:00"
 }
