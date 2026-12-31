@@ -101,81 +101,15 @@
           }
         ]
       },
-      "https://gift-shop.landpress.line.me/202612_family_icecream/": {
-        "status": "LIVE",
-        "title": "LINE禮物｜12月新朋友限定心意禮！新客購買/送禮 全家 Fami霜淇淋(口味不限) 只要1元！",
-        "products": [
-          {
-            "id": "322609972",
-            "buyable": false,
-            "saleStatus": "OUTOFSTOCK",
-            "stock": 0,
-            "name": "[新客限定1元體驗品]【全家】Fami霜淇淋 (口味不限)",
-            "url": "https://giftshop-tw.line.me/products/322609972"
-          }
-        ]
-      },
-      "https://gift-shop.landpress.line.me/202612_7-11_breakfast/": {
-        "status": "LIVE",
-        "title": "LINE禮物｜12月新朋友限定心意禮！新客購買/送禮 7-ELEVEN 45元超值餐購物金 只要1元！",
-        "products": [
-          {
-            "id": "322609975",
-            "buyable": true,
-            "saleStatus": "SALE",
-            "stock": 1,
-            "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
-            "url": "https://giftshop-tw.line.me/products/322609975"
-          }
-        ]
-      },
-      "https://gift-shop.landpress.line.me/202612_1point/": {
-        "status": "LIVE",
-        "title": "LINE禮物｜用1點把願望放進聖誕襪！",
-        "products": [
-          {
-            "id": "322606846",
-            "buyable": false,
-            "saleStatus": "CLOSE",
-            "stock": 0,
-            "name": "【用1點把願望放進聖誕襪】 希望天天是聖誕節！送出願望最高拿1200點",
-            "url": "https://giftshop-tw.line.me/products/322606846"
-          },
-          {
-            "id": "322613935",
-            "buyable": false,
-            "saleStatus": "CLOSE",
-            "stock": 21846,
-            "name": "【用1點把願望放進聖誕襪】 希望有吃不完的零食！送出願望最高拿1200點",
-            "url": "https://giftshop-tw.line.me/products/322613935"
-          },
-          {
-            "id": "322613939",
-            "buyable": false,
-            "saleStatus": "CLOSE",
-            "stock": 19737,
-            "name": "【用1點把願望放進聖誕襪】 希望擁有一扇任務門！送出願望最高拿1200點",
-            "url": "https://giftshop-tw.line.me/products/322613939"
-          },
-          {
-            "id": "322613940",
-            "buyable": false,
-            "saleStatus": "CLOSE",
-            "stock": 17223,
-            "name": "【用1點把願望放進聖誕襪】 希望禮物拆不完！送出願望最高拿1200點",
-            "url": "https://giftshop-tw.line.me/products/322613940"
-          }
-        ]
-      },
       "https://gift-shop.landpress.line.me/202701_7-11_coffee/": {
         "status": "LIVE",
         "title": "LINE禮物｜1月新朋友限定心意禮！新客購買/送禮 7-ELEVEN CITY CAFE 熱美式咖啡(大) 只要1元！",
         "products": [
           {
             "id": "322635400",
-            "buyable": false,
-            "saleStatus": "WAIT",
-            "stock": 5500,
+            "buyable": true,
+            "saleStatus": "SALE",
+            "stock": 5489,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN CITY CAFE熱美式(大)",
             "url": "https://giftshop-tw.line.me/products/322635400"
           }
@@ -187,8 +121,8 @@
         "products": [
           {
             "id": "322635402",
-            "buyable": false,
-            "saleStatus": "WAIT",
+            "buyable": true,
+            "saleStatus": "SALE",
             "stock": 11000,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN 超值組合45元超值餐購物金(一次抵用型)",
             "url": "https://giftshop-tw.line.me/products/322635402"
@@ -208,5 +142,5 @@
     ],
     "homeProducts": []
   },
-  "updatedAt": "2026-12-31T23:11:58.725608+08:00"
+  "updatedAt": "2027-01-01T00:16:23.907346+08:00"
 }
