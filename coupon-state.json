@@ -87,8 +87,8 @@
       },
       "2582043": {
         "status": "ISSUING",
-        "remaining": 15472,
-        "claimed": 4528,
+        "remaining": 15408,
+        "claimed": 4592,
         "title": "新客限定：$90元限量優惠券"
       }
     },
@@ -151,11 +151,11 @@
         "id": "322633121",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 187453,
+        "stock": 187377,
         "name": "【莎莉為你送上1點新年好運】用 LINE POINTS 1點最高兌1111點！",
         "url": "https://giftshop-tw.line.me/products/322633121"
       }
     ]
   },
-  "updatedAt": "2027-01-02T03:14:00.846424+08:00"
+  "updatedAt": "2027-01-02T04:17:27.334414+08:00"
 }
