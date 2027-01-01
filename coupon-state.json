@@ -87,8 +87,8 @@
       },
       "2582043": {
         "status": "ISSUING",
-        "remaining": 17815,
-        "claimed": 2185,
+        "remaining": 17675,
+        "claimed": 2325,
         "title": "新客限定：$90元限量優惠券"
       }
     },
@@ -115,7 +115,7 @@
             "id": "322635400",
             "buyable": true,
             "saleStatus": "SALE",
-            "stock": 4524,
+            "stock": 4446,
             "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN CITY CAFE熱美式(大)",
             "url": "https://giftshop-tw.line.me/products/322635400"
           }
@@ -151,11 +151,11 @@
         "id": "322635400",
         "buyable": true,
         "saleStatus": "SALE",
-        "stock": 4544,
+        "stock": 4469,
         "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN CITY CAFE熱美式(大)",
         "url": "https://giftshop-tw.line.me/products/322635400"
       }
     ]
   },
-  "updatedAt": "2027-01-01T19:16:52.943065+08:00"
+  "updatedAt": "2027-01-01T20:18:30.420282+08:00"
 }
